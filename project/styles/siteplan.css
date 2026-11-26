@@ -1,6 +1,163 @@
 
-/* Wireframes */
+/* Google Fonts are loaded in the HTML file */
 
+/* CSS Variables */
+:root {
+    --primary-color: #6C3DB5;
+    --secondary-color: #2878B5;
+    --background-color: #F3F0FA;
+    --accent-color: #E0D3F5;
+    --light-blue: #EAF4FC;
+    --white: #FFFFFF;
+    --text-color: #26344A;
+
+    --heading-font: "Montserrat", sans-serif;
+    --body-font: "Open Sans", sans-serif;
+}
+
+/* General Styles */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: var(--background-color);
+    color: var(--text-color);
+    font-family: var(--body-font);
+    line-height: 1.6;
+}
+
+header {
+    background-color: var(--primary-color);
+    color: var(--white);
+    padding: 25px 20px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    font-family: var(--heading-font);
+    font-size: 2rem;
+}
+
+header p {
+    margin: 8px 0 0;
+}
+
+main {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+section {
+    background-color: var(--white);
+    padding: 20px;
+    margin-bottom: 25px;
+    border-radius: 8px;
+    border-left: 5px solid var(--primary-color);
+}
+
+h2,
+h3 {
+    color: var(--primary-color);
+    font-family: var(--heading-font);
+}
+
+h2 {
+    border-bottom: 2px solid var(--accent-color);
+    padding-bottom: 8px;
+}
+
+p {
+    margin: 10px 0;
+}
+
+ul {
+    padding-left: 25px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+/* Site Logo */
+.logo {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 55px;
+    height: 55px;
+    margin-bottom: 10px;
+    border-radius: 50%;
+    background-color: var(--white);
+    color: var(--primary-color);
+    font-family: var(--heading-font);
+    font-size: 1.8rem;
+    font-weight: bold;
+}
+
+/* Color Schema */
+.color-palette {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.color-box {
+    min-height: 90px;
+    padding: 15px;
+    border: 1px solid #CCCCCC;
+    border-radius: 6px;
+    text-align: center;
+}
+
+.primary-color {
+    background-color: var(--primary-color);
+    color: var(--white);
+}
+
+.secondary-color {
+    background-color: var(--secondary-color);
+    color: var(--white);
+}
+
+.background-color {
+    background-color: var(--background-color);
+    color: var(--text-color);
+}
+
+.accent-color {
+    background-color: var(--accent-color);
+    color: var(--text-color);
+}
+
+.light-blue {
+    background-color: var(--light-blue);
+    color: var(--text-color);
+}
+
+.white-color {
+    background-color: var(--white);
+    color: var(--text-color);
+}
+
+/* Typography Examples */
+.heading-example {
+    font-family: var(--heading-font);
+    color: var(--primary-color);
+    font-weight: bold;
+}
+
+.body-example {
+    font-family: var(--body-font);
+    color: var(--text-color);
+}
+
+/* Wireframes */
 .wireframe {
     border: 2px solid var(--primary-color);
     padding: 12px;
@@ -27,7 +184,7 @@
 }
 
 .wireframe .wf-hero {
-    background-color: #E0D3F5;
+    background-color: var(--accent-color);
     padding: 35px 10px;
 }
 
@@ -46,7 +203,7 @@
 }
 
 .wireframe .wf-services div {
-    background-color: #EAF4FC;
+    background-color: var(--light-blue);
     padding: 25px 5px;
     border: 1px solid var(--secondary-color);
 }
@@ -57,7 +214,7 @@
 
 .wireframe .wf-appointment {
     padding: 35px 10px;
-    background-color: #E0D3F5;
+    background-color: var(--accent-color);
 }
 
 .wireframe .wf-footer {
@@ -67,6 +224,7 @@
     margin-bottom: 0;
 }
 
+/* Mobile Wireframe */
 .mobile-container {
     max-width: 300px;
     margin: 15px auto 25px;
@@ -85,8 +243,36 @@
     font-style: italic;
 }
 
-/* Responsive design */
+/* Footer */
+footer {
+    background-color: var(--primary-color);
+    color: var(--white);
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+footer p {
+    margin: 5px;
+}
+
+/* Responsive Design */
 @media screen and (max-width: 600px) {
+    header h1 {
+        font-size: 1.5rem;
+    }
+
+    main {
+        padding: 12px;
+    }
+
+    section {
+        padding: 15px;
+    }
+
+    .color-palette {
+        grid-template-columns: 1fr;
+    }
 
     .desktop-wireframe .wf-header {
         flex-direction: column;
@@ -95,5 +281,4 @@
     .desktop-wireframe .wf-services {
         grid-template-columns: 1fr;
     }
-
 }
