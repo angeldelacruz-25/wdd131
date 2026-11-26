@@ -4,312 +4,236 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <meta name="description" content="Website planning document for Polanco's Dental Clinic, including its purpose, audience, color scheme, typography, and homepage layouts.">
-
+    <meta name="description" content="Explore the website plan for Polanco's Dental Clinic, including its purpose, services, branding, colors, typography, and wireframes.">
     <meta name="author" content="Angel De La Cruz">
-
-    <title>Polanco's Dental Clinic | Site Plan</title>
-
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-
-    <!-- CSS -->
+    <title>Polanco's Dental Clinic | Website Plan</title>
     <link rel="stylesheet" href="styles/siteplan.css">
 </head>
 
 <body>
 
     <header>
-        <div class="logo">
-            <span class="logo-icon">P</span>
-            <span>Polanco's Dental Clinic</span>
-        </div>
-
-        <p>Your smile, our priority.</p>
+        <h1>Polanco's Dental Clinic</h1>
+        <nav>
+            <a href="#purpose">Purpose</a>
+            <a href="#audience">Audience</a>
+            <a href="#branding">Branding</a>
+            <a href="#colors">Colors</a>
+            <a href="#typography">Typography</a>
+            <a href="#wireframes">Wireframes</a>
+        </nav>
     </header>
 
     <main>
 
-        <h1>Website Planning Document</h1>
-
-        <!-- 1. Site Name -->
-        <section>
-            <h2>1. Site Name</h2>
-
-            <h3>Polanco's Dental Clinic</h3>
-
-            <p>
-                I chose this name because it represents a professional
-                dental clinic focused on helping people maintain healthy
-                teeth and beautiful smiles. The name is simple, memorable,
-                and gives the clinic a professional identity.
-            </p>
-
-            <p>
-                <strong>Proposed domain:</strong>
-                polancosdentalclinic.com
-            </p>
-
-            <div class="logo-preview">
-                <span class="logo-icon">P</span>
-
-                <div>
-                    <strong>POLANCO'S</strong>
-                    <p>DENTAL CLINIC</p>
-                </div>
-            </div>
-        </section>
-
-        <!-- 2. Site Purpose -->
-        <section>
-            <h2>2. Site Purpose</h2>
-
+        <!-- Website Purpose -->
+        <section id="purpose" class="plan-section">
+            <h2>Site Purpose</h2>
             <p>
                 The purpose of Polanco's Dental Clinic website is to
-                provide patients with useful information about dental
-                care and available services. Visitors will be able to
-                explore different dental treatments, learn about the
-                dental team, and request appointments through an
-                online form.
-            </p>
-
-            <p>
-                The website will also provide contact information,
-                clinic details, and recommendations to help visitors
-                feel comfortable choosing the right dental care.
-                Its main goal is to make dental information accessible
-                and make scheduling appointments easier for patients.
+                provide information about dental services, introduce
+                the clinic and its professionals, and help patients
+                schedule appointments. The website will make it easy
+                for visitors to learn about available treatments,
+                contact the clinic, and understand the importance
+                of maintaining good oral health.
             </p>
         </section>
 
-        <!-- 3. Scenarios -->
-        <section>
-            <h2>3. Scenarios</h2>
-
+        <!-- Target Audience -->
+        <section id="audience" class="plan-section">
+            <h2>Target Audience</h2>
             <p>
-                These are common questions that visitors might ask
-                when using the website:
+                The target audience includes individuals and families
+                looking for professional dental care. This includes
+                children, teenagers, adults, and older people who
+                want to maintain healthy teeth and improve their smiles.
             </p>
 
+            <h3>Audience Questions</h3>
             <ul>
-                <li>
-                    What dental services and treatments does the
-                    clinic offer?
-                </li>
-
-                <li>
-                    How can I schedule an appointment with a dentist?
-                </li>
-
-                <li>
-                    Where is the dental clinic located and how can
-                    I contact it?
-                </li>
-
-                <li>
-                    What should I expect during my first dental
-                    consultation?
-                </li>
+                <li>What dental services does the clinic offer?</li>
+                <li>How can I schedule an appointment?</li>
+                <li>Where is the dental clinic located?</li>
+                <li>How can I contact the clinic?</li>
             </ul>
         </section>
 
-        <!-- 4. Color Schema -->
-        <section>
-            <h2>4. Color Schema</h2>
+        <!-- Branding -->
+        <section id="branding" class="plan-section">
+            <h2>Branding</h2>
 
+            <h3>Website Name</h3>
+            <p>Polanco's Dental Clinic</p>
+
+            <h3>Logo</h3>
+            <div class="logo-placeholder">
+                <span>Polanco's</span>
+                <strong>Dental Clinic</strong>
+                <p>Your Smile, Our Priority</p>
+            </div>
+
+            <h3>Brand Message</h3>
             <p>
-                The website will mainly use purple, with blue as
-                a secondary color. These colors create a modern,
-                welcoming, and professional appearance that
-                represents cleanliness, trust, and quality dental care.
+                Your Smile, Our Priority. We are committed to providing
+                professional dental care in a comfortable and friendly
+                environment.
+            </p>
+        </section>
+
+        <!-- Color Scheme -->
+        <section id="colors" class="plan-section">
+            <h2>Color Scheme</h2>
+            <p>
+                The website will use purple as its primary color and
+                blue as its secondary color. White and light lavender
+                will be used for backgrounds to create a clean and
+                welcoming appearance.
             </p>
 
-            <div class="color-grid">
-
-                <div class="color-card">
-                    <div class="swatch purple"></div>
-                    <h3>Primary Purple</h3>
-                    <p>#6C3DB5</p>
-                    <p>
-                        Used for the header, footer, main headings,
-                        buttons, and important accents.
-                    </p>
+            <div class="color-container">
+                <div class="color-box purple">
+                    <span>Primary</span>
+                    <strong>#6A0DAD</strong>
                 </div>
 
-                <div class="color-card">
-                    <div class="swatch blue"></div>
-                    <h3>Secondary Blue</h3>
-                    <p>#2878B5</p>
-                    <p>
-                        Used for navigation links, secondary elements,
-                        and decorative details.
-                    </p>
+                <div class="color-box blue">
+                    <span>Secondary</span>
+                    <strong>#2878C8</strong>
                 </div>
 
-                <div class="color-card">
-                    <div class="swatch light-purple"></div>
-                    <h3>Light Purple</h3>
-                    <p>#F3F0FA</p>
-                    <p>
-                        Used for the main page background and
-                        content sections.
-                    </p>
+                <div class="color-box lavender">
+                    <span>Background</span>
+                    <strong>#E9DDF7</strong>
                 </div>
 
-                <div class="color-card">
-                    <div class="swatch light-blue"></div>
-                    <h3>Light Blue</h3>
-                    <p>#EAF4FC</p>
-                    <p>
-                        Used for cards, information boxes,
-                        and decorative backgrounds.
-                    </p>
+                <div class="color-box white">
+                    <span>White</span>
+                    <strong>#FFFFFF</strong>
                 </div>
-
             </div>
         </section>
 
-        <!-- 5. Typography -->
-        <section>
-            <h2>5. Typography</h2>
-
-            <p>
-                The website will use two Google Fonts to create
-                a professional, modern, and readable design.
-            </p>
+        <!-- Typography -->
+        <section id="typography" class="plan-section">
+            <h2>Typography</h2>
 
             <div class="font-example">
-                <h3 class="montserrat">Montserrat</h3>
-
+                <h3>Arial - Headings</h3>
                 <p>
-                    Montserrat will be used for headings, titles,
-                    and section names. This font gives the website
-                    a modern and professional appearance.
+                    Arial will be used for headings because it is
+                    clean, modern, and easy to read.
                 </p>
             </div>
 
             <div class="font-example">
-                <h3 class="open-sans">Open Sans</h3>
-
-                <p>
-                    Open Sans will be used for paragraphs,
-                    navigation links, forms, and general content.
-                    It is easy to read and works well on both
-                    desktop and mobile screens.
+                <h3>Verdana - Body Text</h3>
+                <p class="verdana">
+                    Verdana will be used for paragraphs and descriptions
+                    because it provides excellent readability.
                 </p>
             </div>
         </section>
 
-
-        <!-- 6. Wireframes -->
-        <section>
-            <h2>6. Wireframes</h2>
-
+        <!-- Wireframes -->
+        <section id="wireframes" class="plan-section">
+            <h2>Wireframes</h2>
             <p>
-                These wireframes represent the planned homepage layout
-                for desktop and mobile devices.
+                The following wireframes show the planned layout
+                of the website on desktop and mobile devices.
             </p>
 
-            <!-- Desktop Wireframe -->
             <h3>Desktop Wireframe</h3>
 
-            <div class="wireframe desktop-wireframe">
+            <div class="wireframe desktop">
 
                 <div class="wf-header">
                     <strong>POLANCO'S DENTAL CLINIC</strong>
-                    <span>HOME | SERVICES | ABOUT | APPOINTMENT</span>
+                    <span>Home | Services | About | Contact</span>
                 </div>
 
                 <div class="wf-hero">
-                    <strong>YOUR SMILE, OUR PRIORITY</strong>
-                    <p>Welcome Message / Main Dental Clinic Image</p>
-                    <span>BOOK AN APPOINTMENT</span>
+                    <div class="wf-hero-text">
+                        <h3>Your Smile, Our Priority</h3>
+                        <p>Welcome to our dental clinic.</p>
+                        <div class="wf-button">Book Appointment</div>
+                    </div>
+                    <div class="wf-image">HERO IMAGE</div>
                 </div>
 
                 <div class="wf-services">
-                    <div>TEETH CLEANING</div>
-                    <div>WHITENING</div>
-                    <div>DENTAL CHECKUP</div>
+                    <h3>Our Dental Services</h3>
+                    <div class="wf-cards">
+                        <div>Dental Cleaning</div>
+                        <div>Teeth Whitening</div>
+                        <div>Orthodontics</div>
+                    </div>
                 </div>
 
                 <div class="wf-about">
-                    ABOUT OUR CLINIC / DENTIST IMAGE
+                    <div>ABOUT IMAGE</div>
+                    <div>
+                        <h3>About Our Clinic</h3>
+                        <p>Information about the clinic and its team.</p>
+                    </div>
                 </div>
 
-                <div class="wf-appointment">
-                    APPOINTMENT FORM / CONTACT INFORMATION
+                <div class="wf-contact">
+                    <h3>Contact Us</h3>
+                    <div>Contact Form</div>
                 </div>
 
                 <div class="wf-footer">
-                    FOOTER / ADDRESS / PHONE / REFERENCES
+                    Footer / Copyright Information
                 </div>
 
             </div>
 
-            <!-- Mobile Wireframe -->
             <h3>Mobile Wireframe</h3>
 
-            <div class="mobile-container">
+            <div class="wireframe mobile">
 
-                <div class="wireframe mobile-wireframe">
+                <div class="wf-header">
+                    <strong>POLANCO'S</strong>
+                    <span>☰ MENU</span>
+                </div>
 
-                    <div class="wf-header">
-                        <strong>POLANCO'S</strong>
-                        <span>MENU ☰</span>
-                    </div>
+                <div class="wf-mobile-section">
+                    <h3>Your Smile, Our Priority</h3>
+                    <div class="wf-mobile-image">HERO IMAGE</div>
+                    <div class="wf-button">Book Appointment</div>
+                </div>
 
-                    <div class="wf-hero">
-                        <strong>YOUR SMILE, OUR PRIORITY</strong>
-                        <p>Main Image</p>
-                        <span>BOOK NOW</span>
-                    </div>
+                <div class="wf-mobile-section">
+                    <h3>Our Dental Services</h3>
+                    <div class="wf-mobile-card">Dental Cleaning</div>
+                    <div class="wf-mobile-card">Teeth Whitening</div>
+                    <div class="wf-mobile-card">Orthodontics</div>
+                </div>
 
-                    <div class="wf-services">
-                        <div>TEETH CLEANING</div>
-                        <div>WHITENING</div>
-                        <div>DENTAL CHECKUP</div>
-                    </div>
+                <div class="wf-mobile-section">
+                    <div class="wf-mobile-image">ABOUT IMAGE</div>
+                    <h3>About Our Clinic</h3>
+                    <p>Clinic information and details.</p>
+                </div>
 
-                    <div class="wf-about">
-                        ABOUT OUR CLINIC
-                    </div>
+                <div class="wf-mobile-section">
+                    <h3>Contact Us</h3>
+                    <div class="wf-mobile-card">Contact Form</div>
+                </div>
 
-                    <div class="wf-appointment">
-                        APPOINTMENT FORM
-                    </div>
-
-                    <div class="wf-footer">
-                        CONTACT / FOOTER
-                    </div>
-
+                <div class="wf-footer">
+                    Footer
                 </div>
 
             </div>
 
-            <p class="wireframe-note">
-                The desktop layout uses multiple columns to display
-                information side by side. The mobile layout stacks
-                the content vertically to make navigation and reading
-                easier on smaller screens.
-            </p>
-
         </section>
-
 
     </main>
 
     <footer>
-        <p>
-            Polanco's Dental Clinic | Website Planning Document
-        </p>
-
-        <p>
-            Created by Angel De La Cruz | WDD131
-        </p>
+        <p>&copy; 2026 Polanco's Dental Clinic | Website Plan</p>
     </footer>
 
 </body>
