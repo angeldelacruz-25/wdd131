@@ -1,0 +1,153 @@
+
+/* General styles */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f1f0fa;
+    color: #25213a;
+}
+
+header {
+    background-color: #483d8b;
+    color: white;
+    text-align: center;
+    padding: 1.5rem;
+}
+
+header h1 {
+    margin: 0;
+}
+
+main {
+    max-width: 550px;
+    margin: 2rem auto;
+    padding: 1.5rem;
+}
+
+form {
+    background-color: white;
+    padding: 1.5rem;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.12);
+}
+
+label,
+legend {
+    font-weight: bold;
+    display: block;
+    margin-top: 1rem;
+    margin-bottom: 0.4rem;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 0.8rem;
+    border: 1px solid #aaa;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+fieldset {
+    border: 1px solid #c5c1df;
+    border-radius: 5px;
+    padding: 1rem;
+    margin-top: 1.2rem;
+}
+
+fieldset label {
+    font-weight: normal;
+    margin: 0.7rem 0;
+}
+
+
+
+.rating-field {
+    border: 1px solid #c5c1df;
+    border-radius: 5px;
+    padding: 1rem;
+    margin-top: 1.2rem;
+}
+
+.rating {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.rating-option {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+    margin: 0;
+    cursor: pointer;
+}
+
+.rating-option span {
+    color: #483d8b;
+    font-size: 1.3rem;
+}
+
+.rating-option input[type="radio"] {
+    width: auto;
+    margin: 0;
+}
+
+
+fieldset input[type="checkbox"] {
+    width: auto;
+    margin-right: 0.5rem;
+}
+
+input[type="submit"] {
+    background-color: #483d8b;
+    color: white;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 1.5rem;
+}
+
+input[type="submit"]:hover {
+    background-color: #29205f;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: 2px solid #3975b9;
+    border-color: #3975b9;
+}
+
+footer {
+    background-color: #29205f;
+    color: white;
+    text-align: center;
+    padding: 1.2rem;
+    margin-top: 2rem;
+}
+
+footer p {
+    margin: 0.5rem;
+}
+
+/* Mobile layout */
+@media screen and (max-width: 600px) {
+    main {
+        margin: 1rem;
+        padding: 0.5rem;
+    }
+
+    form {
+        padding: 1rem;
+    }
+}

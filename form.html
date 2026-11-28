@@ -1,0 +1,103 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Submit a product review by rating its quality, installation date, and useful features.">
+    <meta name="author" content="Angel De La Cruz">
+    <title>Product Review Form</title>
+
+    <link rel="stylesheet" href="styles/form.css">
+    <script src="scripts/form.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <h1>Product Review</h1>
+    </header>
+
+    <main>
+        <form method="get" action="review.html">
+
+            <label for="product">Product Name</label>
+            <select id="product" name="product" required>
+                <option value="" disabled selected>Select a Product ...</option>
+            </select>
+
+
+            <fieldset class="rating-field">
+                <legend>Overall Rating</legend>
+
+                <div class="rating">
+                    <label class="rating-option">
+                        <span>☆</span>
+                        <input type="radio" id="rating1" name="rating" value="1" required>
+                    </label>
+
+                    <label class="rating-option">
+                        <span>☆☆</span>
+                        <input type="radio" id="rating2" name="rating" value="2">
+                    </label>
+
+                    <label class="rating-option">
+                        <span>☆☆☆</span>
+                        <input type="radio" id="rating3" name="rating" value="3">
+                    </label>
+
+                    <label class="rating-option">
+                        <span>☆☆☆☆</span>
+                        <input type="radio" id="rating4" name="rating" value="4">
+                    </label>
+
+                    <label class="rating-option">
+                        <span>☆☆☆☆☆</span>
+                        <input type="radio" id="rating5" name="rating" value="5">
+                    </label>
+                </div>
+            </fieldset>
+
+
+            <label for="installation">Date of Installation</label>
+            <input type="date" id="installation" name="installation" required>
+
+            <fieldset>
+                <legend>Useful Features</legend>
+
+                <label for="durability">
+                    <input type="checkbox" id="durability" name="features" value="Durability">
+                    Durability
+                </label>
+
+                <label for="ease">
+                    <input type="checkbox" id="ease" name="features" value="Ease of Use">
+                    Ease of Use
+                </label>
+
+                <label for="performance">
+                    <input type="checkbox" id="performance" name="features" value="Performance">
+                    Performance
+                </label>
+
+                <label for="design">
+                    <input type="checkbox" id="design" name="features" value="Design">
+                    Design
+                </label>
+            </fieldset>
+
+            <label for="review">Written Review (Optional)</label>
+            <textarea id="review" name="review" rows="5"></textarea>
+
+            <label for="username">Your Name (Optional)</label>
+            <input type="text" id="username" name="username">
+
+            <input type="submit" value="Submit Review">
+        </form>
+    </main>
+
+    <footer>
+        <p>&copy; <span id="currentyear"></span> | Angel De La Cruz | Dominican Republic</p>
+        <p>Last Modification: <span id="lastModified"></span></p>
+    </footer>
+</body>
+</html>
