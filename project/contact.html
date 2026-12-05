@@ -1,0 +1,105 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Polanco's Dental Clinic and request an appointment for professional dental care.">
+    <meta name="author" content="Angel De La Cruz">
+    <title>Contact Us | Polanco's Dental Clinic</title>
+    <link rel="stylesheet" href="styles/siteplan.css">
+    <script src="scripts/siteplan.js" defer></script>
+</head>
+<body>
+
+<header>
+    <div class="header-container">
+        <a href="index.html" class="logo">
+            <span>Polanco's</span>
+            <small>Dental Clinic</small>
+        </a>
+
+        <button id="menu-button" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+
+        <nav id="navigation">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<main>
+    <section class="page-banner">
+        <h1>Contact Us</h1>
+        <p>We would love to help you achieve a healthier smile.</p>
+    </section>
+
+    <section class="appointment section-container">
+
+        <div class="appointment-content">
+            <p class="section-label">GET IN TOUCH</p>
+            <h2>Schedule Your Appointment</h2>
+            <p>
+                Complete the form to send us your appointment request.
+                We look forward to helping you take care of your smile.
+            </p>
+
+            <div class="contact-info">
+                <h3>Polanco's Dental Clinic</h3>
+                <p><strong>Services:</strong> Professional Dental Care</p>
+                <p><strong>Appointments:</strong> Contact us through the form.</p>
+            </div>
+        </div>
+
+        <form id="appointment-form">
+
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name"
+                   placeholder="Enter your full name" required>
+
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email"
+                   placeholder="Enter your email" required>
+
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone"
+                   placeholder="Enter your phone number" required>
+
+            <label for="service">Select a Service</label>
+            <select id="service" name="service" required>
+                <option value="" selected disabled>Select a service</option>
+                <option value="Dental Cleaning">Dental Cleaning</option>
+                <option value="Teeth Whitening">Teeth Whitening</option>
+                <option value="Dental Checkups">Dental Checkups</option>
+                <option value="Dental Fillings">Dental Fillings</option>
+            </select>
+
+            <label for="date">Preferred Appointment Date</label>
+            <input type="date" id="date" name="date" required>
+
+            <label for="message">Additional Information</label>
+            <textarea id="message" name="message"
+                      placeholder="Tell us anything else we should know"></textarea>
+
+            <button type="submit" class="primary-button">
+                Request Appointment
+            </button>
+
+            <p id="form-message" role="status" aria-live="polite"></p>
+
+        </form>
+    </section>
+</main>
+
+<footer>
+    <h2>Polanco's Dental Clinic</h2>
+    <p>Creating healthy smiles, one patient at a time.</p>
+    <p>&copy; <span class="current-year"></span> Polanco's Dental Clinic. All rights reserved.</p>
+    <p>Website created by Angel De La Cruz</p>
+</footer>
+
+</body>
+</html>
