@@ -1,6 +1,4 @@
 
-// CURRENT YEAR IN FOOTER
-
 const yearElements = document.querySelectorAll(".current-year");
 
 yearElements.forEach((element) => {
@@ -8,7 +6,6 @@ yearElements.forEach((element) => {
 });
 
 
-// MOBILE NAVIGATION
 
 const menuButton = document.querySelector("#menu-button");
 const navigation = document.querySelector("#navigation");
@@ -44,7 +41,6 @@ if (menuButton && navigation) {
 }
 
 
-// APPOINTMENT DATE VALIDATION
 
 const dateInput = document.querySelector("#date");
 
@@ -61,7 +57,6 @@ if (dateInput) {
 }
 
 
-// APPOINTMENT FORM
 
 const appointmentForm = document.querySelector("#appointment-form");
 
